@@ -12,7 +12,8 @@ class test_op(unittest.TestCase):
             self.assertEqual(div(10, 2), 5)
 
     def test_div_zero(self):
-                self.assertEqual(div(10, 0), "Erreur, division par zero impossible")
+                with self.assertRaises(ValueError):
+                    div(10, 0)
 
 if __name__=="__main__":
        unittest.main()

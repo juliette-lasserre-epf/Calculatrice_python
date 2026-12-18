@@ -6,6 +6,6 @@ def mult (a, b):
     return a*b
 def div(a, b):
     if b ==0:
-        return "Erreur, division par zero impossible"
+        raise ValueError("Erreur, division par zero impossible")
     return a/b
 
