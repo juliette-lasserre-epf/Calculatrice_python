@@ -30,7 +30,11 @@ def calculatrice():
         elif choix == '3':
             print("Résultat:", mult(a, b))
         elif choix == '4':
-            print("Résultat:", div(a, b))
+            try: 
+                result = div(a, b)
+                print("Résultat:", result)
+            except ValueError as e:
+                print("Erreur:", e)
 
 if __name__ == "__main__":
     calculatrice()
